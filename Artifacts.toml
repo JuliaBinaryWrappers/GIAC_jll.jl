@@ -1,11 +1,11 @@
 [[GIAC]]
 arch = "aarch64"
-git-tree-sha1 = "0e07016286c87d45fbc603c5cfd256333e9f94c6"
+git-tree-sha1 = "6a300824ddc85a0b3ea6a1edcbb5890b4fd3f5a5"
 os = "macos"
 
     [[GIAC.download]]
-    sha256 = "5d72c2991cd0a9f12d8fc10193d226407ff84fc956d42253490eaaba77474d24"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.aarch64-apple-darwin.tar.gz"
+    sha256 = "2a41c86e2ff6cfea23c6fec4ceafa6166543d6dec3ffcdd559aa72335b2ddfb1"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.aarch64-apple-darwin.tar.gz"
 [[GIAC]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -15,7 +15,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "75f4e2342508a352f63b583a3d4939b3a22c8892826b8b86709beb03a9ab872b"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.aarch64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.aarch64-linux-gnu-cxx11.tar.gz"
 [[GIAC]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -25,15 +25,15 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "c230fa04c4576619c3b1244e5207dcc89d7c9d4359dbd8605179a161f2f300e5"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.aarch64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.aarch64-linux-musl-cxx11.tar.gz"
 [[GIAC]]
 arch = "aarch64"
-git-tree-sha1 = "b5ff6ce03cb2b182058566fe0b5a2fc1b1e2e694"
+git-tree-sha1 = "97145b0e70e9bf302bb068a15ae46296f510de2b"
 os = "freebsd"
 
     [[GIAC.download]]
-    sha256 = "7c0446813f279ea3fbc1af42402643fa1348bf7c90a826efb7184aa4f34cb72d"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "f50fe6a6d290e2ca5e92a982a56a57898b03ae40bb5c9f388e09d743acb88dcd"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.aarch64-unknown-freebsd.tar.gz"
 [[GIAC]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -44,7 +44,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "978ceca9f91b64e9b3005300de3aa386919241229db1763b08c54d3b40d79299"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[GIAC]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -55,7 +55,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "9c5ba5bd239556ef0fd15f9c10c6457daaf8b8ec5dfc969164bcf1830689169b"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.armv6l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[GIAC]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -66,7 +66,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "a83495c406ecd5a320b5f858191461829622bed0c27e669555c469dfbd33f358"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[GIAC]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -77,7 +77,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "33d906c63bcb46a8798daaf8b73321c642b562ea36f19a697af110f79a1ebc96"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.armv7l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[GIAC]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -87,7 +87,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "1e908e2c466b4e037fb6af59391549abca3fc8db1bac735e8790dadcb0569101"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.i686-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.i686-linux-gnu-cxx11.tar.gz"
 [[GIAC]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -97,16 +97,16 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "de7aacdcd61b297f26eb350b462e2f0a4c9b718fe1e2d7a96a2c55dad68cd283"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.i686-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.i686-linux-musl-cxx11.tar.gz"
 [[GIAC]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f32ac44ff615148e5e45184f6cd78e9a143d0569"
+git-tree-sha1 = "1bce81b0f8465a5cd8ac1f7bd16fcd6768206c68"
 os = "windows"
 
     [[GIAC.download]]
-    sha256 = "d5092715f065c76261e2dcb53bcb944568fc535652dc212d7b465f82676f6ded"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "a88a56a1c488e1f26522820577a85b4b2bd6da4b690f970976cb41286faa750a"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.i686-w64-mingw32-cxx11.tar.gz"
 [[GIAC]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -116,7 +116,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "806444bb38bb7929682106d6c3daceb264a795cf631227bd318799538c16ff5e"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.powerpc64le-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[GIAC]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -126,15 +126,15 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "014ed3f2a853164ee4e066793e85aa7df7f244e8798c9940586a7ab5b3e9166f"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.riscv64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.riscv64-linux-gnu-cxx11.tar.gz"
 [[GIAC]]
 arch = "x86_64"
-git-tree-sha1 = "1629572758b86b1a522ddefc1e2836f95517199d"
+git-tree-sha1 = "a7c146db4b47a6ad709cc345ddf90e95a301869f"
 os = "macos"
 
     [[GIAC.download]]
-    sha256 = "914c1dd626d7bbcf46f124056d3cc32891e8556767570081657d8136496b69d9"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.x86_64-apple-darwin.tar.gz"
+    sha256 = "16c71779b5ac17a9291488447d33061d868b732acf561e6824d47fac66fa6f04"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.x86_64-apple-darwin.tar.gz"
 [[GIAC]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -144,7 +144,7 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "4533cd592583d2c93a846df3c74f148b2437951d90a456a583f8e570b7912dcf"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.x86_64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.x86_64-linux-gnu-cxx11.tar.gz"
 [[GIAC]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -154,21 +154,21 @@ os = "linux"
 
     [[GIAC.download]]
     sha256 = "7066adf5ccb896e21251d5cdb55daa6a57f4dd7068af04126a1fe396cd8ef9e5"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.x86_64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.x86_64-linux-musl-cxx11.tar.gz"
 [[GIAC]]
 arch = "x86_64"
-git-tree-sha1 = "b1cc75bfb4f1a52f148bd376f7720571ce179fb5"
+git-tree-sha1 = "9274fbe13e0a0cc63eca863184853a9789381998"
 os = "freebsd"
 
     [[GIAC.download]]
-    sha256 = "08e7c00827d5c6d254ecfc34421638bcf65a6940daa3431a4a6fc8c18c2284d7"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "bb113124cb8288ea1a230c60996685632ab48d0049b0c9292da39fc6a3f2200d"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.x86_64-unknown-freebsd.tar.gz"
 [[GIAC]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b953e1fb6c0ad56af24abf43fe786b7d0bf1daae"
+git-tree-sha1 = "d1918486a7603115e7bb5ba2ace475885bb5862f"
 os = "windows"
 
     [[GIAC.download]]
-    sha256 = "0ef5a8d40c99379f369785f35a0dd3d020fbdc2aa06b5b2777ba0dc41108de74"
-    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.2+0/GIAC.v2.0.2.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "5d250dd4a56b4ccb025c9b6918c67409440c35848735168584656b7b6b756b8d"
+    url = "https://github.com/JuliaBinaryWrappers/GIAC_jll.jl/releases/download/GIAC-v2.0.3+0/GIAC.v2.0.3.x86_64-w64-mingw32-cxx11.tar.gz"
