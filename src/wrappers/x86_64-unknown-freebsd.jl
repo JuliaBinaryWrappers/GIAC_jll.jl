@@ -11,16 +11,11 @@ using CompilerSupportLibraries_jll
 using GLPK_jll
 using PARI_jll
 JLLWrappers.@generate_wrapper_header("GIAC")
-JLLWrappers.@declare_file_product(aide_cas)
 JLLWrappers.@declare_library_product(libgiac, "libgiac.so.0")
 JLLWrappers.@declare_executable_product(icas)
+JLLWrappers.@declare_file_product(aide_cas)
 function __init__()
     JLLWrappers.@generate_init_header(Gettext_jll, GMP_jll, MPFR_jll, Readline_jll, GSL_jll, OpenBLAS32_jll, CompilerSupportLibraries_jll, GLPK_jll, PARI_jll)
-    JLLWrappers.@init_file_product(
-        aide_cas,
-        "share/giac/aide_cas",
-    )
-
     JLLWrappers.@init_library_product(
         libgiac,
         "lib/libgiac.so",
@@ -30,6 +25,11 @@ function __init__()
     JLLWrappers.@init_executable_product(
         icas,
         "bin/icas",
+    )
+
+    JLLWrappers.@init_file_product(
+        aide_cas,
+        "share/giac/aide_cas",
     )
 
     JLLWrappers.@generate_init_footer()
